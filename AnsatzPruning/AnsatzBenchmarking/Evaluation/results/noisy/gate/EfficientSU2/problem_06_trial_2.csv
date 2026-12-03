@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+gate,6,2,EfficientSU2,301.42626953125,11372.505291222129,32,4.0,,

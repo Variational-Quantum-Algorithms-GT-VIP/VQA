@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+combined,3,1,ADAPT-VQE,13.7041015625,210.6473308261484,1,1.0,2,Aborted due to a cyclic selection of evolution operators

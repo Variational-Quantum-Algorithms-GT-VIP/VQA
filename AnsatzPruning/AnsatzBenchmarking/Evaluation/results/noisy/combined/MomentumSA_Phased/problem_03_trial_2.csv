@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+combined,3,2,MomentumSA_Phased,6.779052734375,1334.9010980110615,8,1.0,,

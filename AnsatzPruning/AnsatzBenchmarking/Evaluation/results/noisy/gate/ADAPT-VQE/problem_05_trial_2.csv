@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+gate,5,2,ADAPT-VQE,85.330078125,16067.758192008827,12,1.0,12,Maximum number of iterations reached

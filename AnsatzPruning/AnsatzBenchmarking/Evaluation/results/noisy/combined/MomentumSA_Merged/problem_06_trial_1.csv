@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+combined,6,1,MomentumSA_Merged,47.502685546875,4308.65671030432,20,4.0,,

@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+combined,6,3,EfficientSU2,143.203125,1356.0093194106594,32,4.0,,

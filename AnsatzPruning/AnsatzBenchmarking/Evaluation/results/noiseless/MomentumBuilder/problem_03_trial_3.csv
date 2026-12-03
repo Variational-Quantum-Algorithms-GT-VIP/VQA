@@ -1,0 +1,2 @@
+backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
+noiseless,3,3,MomentumBuilder,14.172872646973085,0.13876519678160548,8,1.0,,

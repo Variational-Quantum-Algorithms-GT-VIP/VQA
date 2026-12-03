@@ -1,0 +1,6 @@
+algorithm,backend,common_problems,abs_gap_mean,abs_gap_median,abs_gap_std,time_mean,params_mean,trials_done,problems_covered
+ADAPT-VQE,noiseless,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",0.0,0.0,0.0,487.323,8.1,30,10
+EfficientSU2,noiseless,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",0.9,0.0,1.47,1625.248,31.6,30,10
+MomentumBuilder,noiseless,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",396.287,77.573,583.536,38.202,20.5,30,10
+MomentumSA_Merged,noiseless,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13.44,0.232,26.365,610.738,20.5,30,10
+MomentumSA_Phased,noiseless,"[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",13.861,0.201,30.071,319.841,20.5,30,10

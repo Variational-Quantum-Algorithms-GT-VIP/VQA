@@ -326,9 +326,9 @@ class NetworkTrafficRoutingProblemSet(ProblemSet):
             problem5(),
             problem6(),
             problem7(),
-            #problem8(),
-            #problem9(),
-            #problem10()
+            problem8(),
+            problem9(),
+            problem10()
         ]
 
         problems = [(None, None)] * len(graphs)
