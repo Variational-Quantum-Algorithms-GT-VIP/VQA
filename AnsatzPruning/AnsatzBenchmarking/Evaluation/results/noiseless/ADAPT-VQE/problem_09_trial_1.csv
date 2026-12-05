@@ -1,2 +1,0 @@
-backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
-noiseless,9,1,ADAPT-VQE,1.0000009133519256,4859.764613783918,21,1.0,21,Maximum number of iterations reached

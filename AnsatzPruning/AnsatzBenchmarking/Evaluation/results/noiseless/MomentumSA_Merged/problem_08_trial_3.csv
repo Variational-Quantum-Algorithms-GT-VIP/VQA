@@ -1,2 +1,0 @@
-backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
-noiseless,8,3,MomentumSA_Merged,27.479007773050085,105.58187512401491,36,5.0,,

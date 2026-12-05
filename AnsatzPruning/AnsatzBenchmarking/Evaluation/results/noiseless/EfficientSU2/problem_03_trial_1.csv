@@ -1,2 +1,0 @@
-backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
-noiseless,3,1,EfficientSU2,1.000000138980167,0.2813978181220591,8,1.0,,

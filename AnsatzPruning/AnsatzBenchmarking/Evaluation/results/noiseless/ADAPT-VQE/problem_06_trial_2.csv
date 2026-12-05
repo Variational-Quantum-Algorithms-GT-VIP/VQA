@@ -1,2 +1,0 @@
-backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
-noiseless,6,2,ADAPT-VQE,4.00000000042327,2.5700828349217772,10,4.0,11,Threshold converged

@@ -1,2 +1,0 @@
-backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
-readout,1,3,MomentumBuilder,11.938232421875,65.6115747927688,8,3.0,,

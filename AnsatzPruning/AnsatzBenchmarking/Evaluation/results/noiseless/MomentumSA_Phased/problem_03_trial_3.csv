@@ -1,2 +1,0 @@
-backend,problem,trial,algorithm,energy,time,params,expected,adapt_iterations,termination_criterion
-noiseless,3,3,MomentumSA_Phased,1.0014704247888686,2.7169028483331203,8,1.0,,
