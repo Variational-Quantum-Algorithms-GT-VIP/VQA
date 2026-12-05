@@ -1,0 +1,6 @@
+backend,algorithm,abs_gap_mean,abs_gap_median,abs_gap_std,time_mean,params_mean,trials_done,problems_covered
+noiseless,ADAPT-VQE,0.0,0.0,0.0,487.323,8.1,30,10
+noiseless,EfficientSU2,0.9,0.0,1.47,1625.248,31.6,30,10
+noiseless,MomentumBuilder,396.287,77.573,583.536,38.202,20.5,30,10
+noiseless,MomentumSA_Merged,13.44,0.232,26.365,610.738,20.5,30,10
+noiseless,MomentumSA_Phased,13.861,0.201,30.071,319.841,20.5,30,10

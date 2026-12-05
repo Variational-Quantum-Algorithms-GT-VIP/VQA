@@ -1,0 +1,21 @@
+algorithm,backend,common_problems,abs_gap_mean,abs_gap_median,abs_gap_std,time_mean,params_mean,trials_done,problems_covered
+ADAPT-VQE,ideal,"[2, 3, 4, 5, 6]",53.054,46.936,51.911,2412.375,4.067,15,5
+EfficientSU2,ideal,"[2, 3, 4, 5, 6]",89.502,42.501,79.534,5507.099,20.0,14,5
+MomentumBuilder,ideal,"[2, 3, 4, 5, 6]",104.258,32.778,114.968,132.446,13.2,15,5
+MomentumSA_Merged,ideal,"[2, 3, 4, 5, 6]",14.451,9.939,11.603,4009.626,13.2,15,5
+MomentumSA_Phased,ideal,"[2, 3, 4, 5, 6]",12.861,7.471,8.426,1237.246,13.2,15,5
+ADAPT-VQE,readout,"[5, 6]",79.373,81.821,34.797,3921.232,5.0,6,2
+EfficientSU2,readout,"[5, 6]",198.247,232.175,78.078,10875.97,32.0,5,2
+MomentumBuilder,readout,"[5, 6]",250.46,243.679,97.663,192.215,20.0,6,2
+MomentumSA_Merged,readout,"[5, 6]",23.188,23.311,4.851,4190.756,20.0,6,2
+MomentumSA_Phased,readout,"[5, 6]",22.581,21.874,3.695,1701.498,20.0,6,2
+ADAPT-VQE,gate,"[4, 5, 6]",86.463,84.33,52.386,3144.028,3.778,9,3
+EfficientSU2,gate,"[4, 5, 6]",176.721,164.46,101.118,9113.726,29.143,7,3
+MomentumBuilder,gate,"[4, 5, 6]",158.593,159.107,109.144,180.138,16.333,9,3
+MomentumSA_Merged,gate,"[4, 5, 6]",23.401,20.958,17.123,4445.699,16.333,9,3
+MomentumSA_Phased,gate,"[4, 5, 6]",16.285,18.711,7.812,1484.383,16.333,9,3
+ADAPT-VQE,combined,"[2, 3, 4, 5, 6]",44.29,22.929,39.75,3000.066,3.667,15,5
+EfficientSU2,combined,"[2, 3, 4, 5, 6]",97.524,36.846,106.734,3953.747,19.2,15,5
+MomentumBuilder,combined,"[2, 3, 4, 5, 6]",125.518,34.212,133.489,151.922,13.2,15,5
+MomentumSA_Merged,combined,"[2, 3, 4, 5, 6]",15.211,11.749,11.173,4350.69,13.571,14,5
+MomentumSA_Phased,combined,"[2, 3, 4, 5, 6]",15.793,8.845,12.299,1413.548,13.2,15,5
